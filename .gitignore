@@ -1,4 +1,15 @@
-__pycache__/
-.vscode/
+ Virtual environment
 elisha/
-*.py[cod]
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
