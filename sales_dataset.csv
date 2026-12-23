@@ -1,0 +1,101 @@
+Order_ID,Date,Product,Category,Region,Quantity,Sales_Amount
+ORD1001,2026-05-06,Smartphone,Electronics,South,1,23062.82
+ORD1002,2026-10-07,Headphones,Electronics,North,12,27615.0
+ORD1003,2026-02-17,Monitor,Electronics,South,7,88822.93
+ORD1004,2026-10-15,Office Chair,Furniture,South,9,59693.58
+ORD1005,2026-10-29,Backpack,Accessories,East,7,11895.52
+ORD1006,2026-06-24,Laptop,Electronics,East,3,171538.59
+ORD1007,2026-06-22,Headphones,Electronics,North,4,10914.44
+ORD1008,2026-06-26,Smartphone,Electronics,Central,7,141578.85
+ORD1009,2026-10-02,Desk,Furniture,North,1,9413.52
+ORD1010,2026-11-18,Pen Pack,Stationery,Central,2,242.5
+ORD1011,2026-02-05,Notebook,Stationery,North,10,750.8
+ORD1012,2026-04-30,Office Chair,Furniture,North,5,35653.95
+ORD1013,2026-07-06,Pen Pack,Stationery,South,5,594.4
+ORD1014,2026-05-17,Notebook,Stationery,North,6,452.1
+ORD1015,2026-05-06,Monitor,Electronics,South,11,143871.09
+ORD1016,2026-11-24,Water Bottle,Accessories,Central,7,3005.1
+ORD1017,2026-01-29,Office Chair,Furniture,South,11,68987.27
+ORD1018,2026-02-03,Laptop,Electronics,South,6,323476.86
+ORD1019,2026-12-02,Monitor,Electronics,West,12,161773.2
+ORD1020,2026-05-16,Pen Pack,Stationery,South,11,1309.11
+ORD1021,2026-05-15,Office Chair,Furniture,Central,12,78957.36
+ORD1022,2026-04-23,Pen Pack,Stationery,South,10,1175.9
+ORD1023,2026-01-25,Backpack,Accessories,North,8,13221.84
+ORD1024,2026-12-15,Headphones,Electronics,West,11,25629.89
+ORD1025,2026-11-02,Monitor,Electronics,West,2,27354.7
+ORD1026,2026-01-06,Backpack,Accessories,North,5,9847.95
+ORD1027,2026-06-24,Backpack,Accessories,North,5,9483.5
+ORD1028,2026-01-02,Desk,Furniture,East,7,58692.76
+ORD1029,2026-02-24,Backpack,Accessories,East,3,5408.31
+ORD1030,2026-07-11,Backpack,Accessories,South,10,16916.1
+ORD1031,2026-11-03,Backpack,Accessories,East,9,17555.94
+ORD1032,2026-07-05,Water Bottle,Accessories,East,1,415.07
+ORD1033,2026-10-18,Office Chair,Furniture,North,1,6163.13
+ORD1034,2026-02-05,Smartphone,Electronics,Central,12,263260.32
+ORD1035,2026-10-09,Headphones,Electronics,South,3,7739.64
+ORD1036,2026-08-05,Desk,Furniture,South,9,87033.42
+ORD1037,2026-06-09,Backpack,Accessories,West,12,22420.2
+ORD1038,2026-08-20,Notebook,Stationery,North,8,691.12
+ORD1039,2026-01-11,Office Chair,Furniture,Central,4,23732.92
+ORD1040,2026-01-04,Backpack,Accessories,North,4,7327.36
+ORD1041,2026-01-17,Laptop,Electronics,East,4,200965.6
+ORD1042,2026-12-09,Smartphone,Electronics,West,9,187624.98
+ORD1043,2026-10-20,Office Chair,Furniture,Central,9,54198.09
+ORD1044,2026-07-28,Water Bottle,Accessories,South,4,1902.48
+ORD1045,2026-07-01,Smartphone,Electronics,West,2,45399.04
+ORD1046,2026-01-28,Pen Pack,Stationery,North,8,1029.84
+ORD1047,2026-02-25,Laptop,Electronics,South,7,402572.45
+ORD1048,2026-03-13,Office Chair,Furniture,West,4,26188.68
+ORD1049,2026-02-08,Headphones,Electronics,West,5,12406.55
+ORD1050,2026-10-04,Backpack,Accessories,North,2,3276.42
+ORD1051,2026-09-06,Smartphone,Electronics,West,4,82127.08
+ORD1052,2026-03-26,Office Chair,Furniture,West,7,49162.26
+ORD1053,2026-08-21,Laptop,Electronics,East,7,366920.61
+ORD1054,2026-10-12,Pen Pack,Stationery,West,12,1571.76
+ORD1055,2026-01-30,Headphones,Electronics,Central,4,9593.4
+ORD1056,2026-01-30,Backpack,Accessories,North,1,1889.27
+ORD1057,2026-09-29,Monitor,Electronics,South,8,112063.84
+ORD1058,2026-04-06,Laptop,Electronics,North,9,453431.07
+ORD1059,2026-05-01,Monitor,Electronics,West,2,28981.2
+ORD1060,2026-11-01,Smartphone,Electronics,North,10,208833.5
+ORD1061,2026-10-26,Monitor,Electronics,Central,2,27547.66
+ORD1062,2026-04-15,Backpack,Accessories,East,6,11738.94
+ORD1063,2026-12-10,Office Chair,Furniture,East,5,31822.6
+ORD1064,2026-02-07,Water Bottle,Accessories,North,6,2931.66
+ORD1065,2026-02-21,Water Bottle,Accessories,North,10,4948.6
+ORD1066,2026-03-09,Backpack,Accessories,East,4,7208.48
+ORD1067,2026-03-22,Smartphone,Electronics,West,4,85703.68
+ORD1068,2026-12-01,Backpack,Accessories,Central,12,20746.92
+ORD1069,2026-06-03,Laptop,Electronics,North,11,643369.65
+ORD1070,2026-02-24,Headphones,Electronics,Central,5,11538.55
+ORD1071,2026-04-18,Headphones,Electronics,East,5,11954.4
+ORD1072,2026-05-16,Office Chair,Furniture,Central,11,73419.61
+ORD1073,2026-01-27,Water Bottle,Accessories,North,5,2432.4
+ORD1074,2026-06-20,Pen Pack,Stationery,South,5,545.3
+ORD1075,2026-10-10,Desk,Furniture,West,3,28302.66
+ORD1076,2026-12-20,Backpack,Accessories,South,1,1660.27
+ORD1077,2026-10-26,Backpack,Accessories,Central,1,1920.45
+ORD1078,2026-06-07,Headphones,Electronics,East,7,16196.04
+ORD1079,2026-05-08,Laptop,Electronics,North,6,310865.04
+ORD1080,2026-07-28,Notebook,Stationery,Central,9,775.35
+ORD1081,2026-04-01,Headphones,Electronics,West,4,10729.2
+ORD1082,2026-06-20,Laptop,Electronics,West,3,172806.63
+ORD1083,2026-12-26,Office Chair,Furniture,North,5,30284.8
+ORD1084,2026-04-24,Pen Pack,Stationery,South,1,128.61
+ORD1085,2026-04-27,Water Bottle,Accessories,South,6,2594.82
+ORD1086,2026-06-18,Laptop,Electronics,East,11,567868.73
+ORD1087,2026-09-18,Smartphone,Electronics,West,5,106725.2
+ORD1088,2026-03-01,Backpack,Accessories,East,6,11748.78
+ORD1089,2026-05-16,Headphones,Electronics,North,10,27312.7
+ORD1090,2026-06-10,Smartphone,Electronics,West,10,217120.8
+ORD1091,2026-10-23,Monitor,Electronics,South,9,116314.29
+ORD1092,2026-01-01,Desk,Furniture,Central,1,9375.81
+ORD1093,2026-12-10,Backpack,Accessories,South,11,20668.89
+ORD1094,2026-12-07,Notebook,Stationery,East,7,511.84
+ORD1095,2026-03-05,Monitor,Electronics,East,6,86744.88
+ORD1096,2026-06-17,Backpack,Accessories,West,5,9300.4
+ORD1097,2026-08-04,Desk,Furniture,West,9,74962.08
+ORD1098,2026-07-27,Headphones,Electronics,Central,10,25345.5
+ORD1099,2026-08-09,Laptop,Electronics,Central,5,263280.25
+ORD1100,2026-08-15,Monitor,Electronics,West,11,148525.3
