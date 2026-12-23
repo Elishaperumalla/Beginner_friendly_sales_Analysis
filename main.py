@@ -213,15 +213,3 @@ plt.pie(
 plt.title("Category Sales Contribution")
 plt.axis("equal")
 plt.show()
-
-# 15. Final business insights
-# Analysis	                        Result
-# Total orders	                    100
-# Total revenue                   	7,415,794.95
-# Total units sold	                644
-# Best category	                    Electronics
-# Best region                     	North
-# Lowest-performing region	        Central
-# Best-selling product by quantity	Backpack
-# Highest-value order             	Laptop
-# Highest order value	            643,369.65
